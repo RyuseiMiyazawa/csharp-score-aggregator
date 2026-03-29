@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ScoreAggregator.Cli/ScoreAggregator.Cli.csproj" />
+  <Project Path="ScoreAggregator.Tests/ScoreAggregator.Tests.csproj" />
+</Solution>
